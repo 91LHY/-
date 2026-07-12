@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Joke Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>😂 Random Joke Generator</h1>
+            <p>Get a laugh with random jokes from multiple sources!</p>
+        </header>
+
+        <main>
+            <div class="controls">
+                <button id="getJokeBtn" class="btn btn-primary">Get a Joke</button>
+                <button id="getMultipleBtn" class="btn btn-secondary">Get 5 Jokes</button>
+                <select id="sourceSelect" class="select">
+                    <option value="random">Random Source</option>
+                    <option value="jokeapi">JokeAPI</option>
+                    <option value="official">Official Joke API</option>
+                </select>
+            </div>
+
+            <div id="loading" class="loading hidden">
+                <div class="spinner"></div>
+                <p>Fetching a joke...</p>
+            </div>
+
+            <div id="jokeContainer" class="joke-container">
+                <div id="joke" class="joke-content"></div>
+                <div id="jokeInfo" class="joke-info"></div>
+            </div>
+
+            <div id="multipleJokes" class="multiple-jokes hidden"></div>
+
+            <div id="error" class="error hidden"></div>
+        </main>
+
+        <footer>
+            <p>Made with ❤️ | Powered by JokeAPI & Official Joke API</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
